@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Shotpipe — Screenshots & OG Images is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://shotpipe.io/
+Shotpipe provides a hosted screenshot and Open Graph image generation API. It renders any public URL into a PNG or JPEG image, supporting signed URLs, edge caching, and customizable dimensions. The service offers free and paid tiers, with rate limits and no need for headless browsers on client servers. Ideal for developers needing preview images, social media cards, or website thumbnails programmatically.
+
+**Areas:** Company · API · Screenshot · OGImage · DeveloperTools
+
+## Shotpipe — Screenshots & OG Images on APIs.io
+
+Everything profiled for Shotpipe — Screenshots & OG Images is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shotpipe-io/](https://apis.io/providers/shotpipe-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Shotpipe API](https://apis.io/apis/shotpipe-io/shotpipe-api/) — Screenshot and OG image generation API as documented in the Shotpipe docs.
+- [Shotpipe — Screenshots & OG Images API](https://apis.io/apis/shotpipe-io/shotpipe-io-api/) — Shotpipe — Screenshots & OG Images API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetCheckResponse](https://apis.io/schemas/shotpipe-io/shotpipe-io-get-check-response/)
+- [GetMetaResponse](https://apis.io/schemas/shotpipe-io/shotpipe-io-get-meta-response/)
+- [GetUsageResponse](https://apis.io/schemas/shotpipe-io/shotpipe-io-get-usage-response/)
+- [PostLogoRequest](https://apis.io/schemas/shotpipe-io/shotpipe-io-post-logo-request/)
+- [PostOgRequest](https://apis.io/schemas/shotpipe-io/shotpipe-io-post-og-request/)
+- [PostSignupRequest](https://apis.io/schemas/shotpipe-io/shotpipe-io-post-signup-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shotpipe Io Context](https://apis.io/jsonld/shotpipe-io/shotpipe-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Shotpipe — Screenshots & OG Images API Rules](https://apis.io/rules/shotpipe-io/shotpipe-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Shotpipe — Screenshots & OG Images Authentication](https://apis.io/security/shotpipe-io/shotpipe-io-authentication/)
+- [Shotpipe — Screenshots & OG Images Domain Security](https://apis.io/security/shotpipe-io/shotpipe-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Shotpipe — Screenshots & OG Images Plans Pricing](https://apis.io/plans/shotpipe-io/shotpipe-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://shotpipe.io/)
+- [Documentation](https://shotpipe.io/docs)
+- [Pricing](https://shotpipe.io/pricing)
+- [Sign up](https://shotpipe.io/signup)
+- [Blog](https://shotpipe.io/blog)
+- [Privacy policy](https://shotpipe.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.5** — developing · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 50.6 |
+
+**Agent readiness 20.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 15.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shotpipe-io/](https://apis.io/providers/shotpipe-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Shotpipe — Screenshots & OG Images: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/shotpipe-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
